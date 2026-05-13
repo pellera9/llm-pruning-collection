@@ -1,7 +1,7 @@
 torch
-transformers==4.40.1
+transformers==5.0.0rc3
 datasets==2.14.5
-sentencepiece==0.1.99
+sentencepiece==0.2.1
 accelerate==0.27.2
 peft==0.2.0
 wandb==0.15.10
@@ -16,6 +16,6 @@ importlib-resources==6.0.1
 pycountry==22.3.5
 omegaconf==2.3.0
 pytablewriter==1.0.0
-gradio==3.45.2
+gradio==6.7.0
 googletrans==4.0.0-rc1
 ruff==0.4.1
