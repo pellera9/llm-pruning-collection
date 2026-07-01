@@ -1,7 +1,7 @@
 torch
-transformers==4.40.1
+transformers==5.3.0
 datasets==2.14.5
-sentencepiece==0.1.99
+sentencepiece==0.2.1
 accelerate==0.27.2
 peft==0.2.0
 wandb==0.15.10
